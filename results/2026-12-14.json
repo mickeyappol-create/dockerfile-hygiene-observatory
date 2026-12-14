@@ -1,0 +1,1376 @@
+{
+  "schema": "dockerfile-hygiene-observatory-results/1",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T19:02:46.084425+00:00",
+  "collection": {
+    "repo_query": "GitHub GraphQL top-star preselection checks HEAD:Dockerfile, then GitHub code search fallback filters root Dockerfile, then broad repository search stars:>10000 fork:false archived:false as last fallback",
+    "dockerfile_path_policy": "root Dockerfile only for Day 1",
+    "collection_requests_used": 21,
+    "lint_runs_used": 20,
+    "collection_requests_used_this_run": 21,
+    "lint_runs_used_this_run": 20,
+    "raw_text_stored": false
+  },
+  "rows": [
+    {
+      "repo": "openclaw/openclaw",
+      "stars": 396164,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/Dockerfile",
+      "target_commit": "6f26d1a5a167810aa8420baef1879b2ce171c589",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "2b27d4b6840d66a828115cfbeb3861d2dfdee38eb9380fefbaa0d2cd8deea187",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 13,
+        "info": 4
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "apt_lists_not_cleaned",
+          "severity": "info"
+        },
+        {
+          "rule": "apt_lists_not_cleaned",
+          "severity": "info"
+        },
+        {
+          "rule": "apt_lists_not_cleaned",
+          "severity": "info"
+        },
+        {
+          "rule": "apt_lists_not_cleaned",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 168,
+      "from_count": 13,
+      "verification_receipt": {
+        "receipt_id": "724cd3a73e7556d98aa19eeec873073eedd21b31394a7a2a1d8065a50f61e474",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/724cd3a73e7556d98aa19eeec873073eedd21b31394a7a2a1d8065a50f61e474",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/724cd3a73e7556d98aa19eeec873073eedd21b31394a7a2a1d8065a50f61e474",
+        "issued_at": "2026-12-14T19:02:07.002Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn366l1mxuetxg4dyfl24k"
+      }
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "stars": 272178,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/Dockerfile",
+      "target_commit": "9a8f5e4f4c97d445bf555fec11b80fecbc801f0b",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "a09d1ce4be18479d9de5515ef5a0fe9c7b62b64dcbfe12bfc87fc9187fe2f905",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 6,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 100,
+      "from_count": 7,
+      "verification_receipt": {
+        "receipt_id": "39c7ca401df087076c1eca17c0edd6d5746813702573da528776d79aa7523f1b",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/39c7ca401df087076c1eca17c0edd6d5746813702573da528776d79aa7523f1b",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/39c7ca401df087076c1eca17c0edd6d5746813702573da528776d79aa7523f1b",
+        "issued_at": "2026-12-14T19:02:11.588Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn391j1myaetxgqh7tjcwi"
+      }
+    },
+    {
+      "repo": "microsoft/markitdown",
+      "stars": 201867,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/microsoft/markitdown/main/Dockerfile",
+      "target_commit": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "76f423e24366e9921413b0fae3ba5c18870cb211a57e69c10283132257a8cd46",
+      "decision": "PASS",
+      "counts": {
+        "critical": 0,
+        "warn": 0,
+        "info": 3
+      },
+      "rules": [
+        {
+          "rule": "apt_lists_not_cleaned",
+          "severity": "info"
+        },
+        {
+          "rule": "apt_lists_not_cleaned",
+          "severity": "info"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 16,
+      "from_count": 1,
+      "verification_receipt": {
+        "receipt_id": "147ca785cdb0fd5d0c316284f06a8bbdbe4a071eff21d28f081a6d20a9bfa1f6",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/147ca785cdb0fd5d0c316284f06a8bbdbe4a071eff21d28f081a6d20a9bfa1f6",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/147ca785cdb0fd5d0c316284f06a8bbdbe4a071eff21d28f081a6d20a9bfa1f6",
+        "issued_at": "2026-12-14T19:02:13.936Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3atx1myqetxger8br2ii"
+      }
+    },
+    {
+      "repo": "ollama/ollama",
+      "stars": 190229,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/ollama/ollama/main/Dockerfile",
+      "target_commit": "b02e68f02fdd82ac8ec696137a16f712d5a73454",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "b134dfbfdf260fa39cb13cca2b8b7018964ed6bda09e90190fd2acc074743660",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 34,
+        "info": 2
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "apt_lists_not_cleaned",
+          "severity": "info"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 172,
+      "from_count": 34,
+      "verification_receipt": {
+        "receipt_id": "6872c0ec5ebbb0d635dd4e8b6e5453a504b8e957d68ae33d118a1b678e9093a7",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/6872c0ec5ebbb0d635dd4e8b6e5453a504b8e957d68ae33d118a1b678e9093a7",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/6872c0ec5ebbb0d635dd4e8b6e5453a504b8e957d68ae33d118a1b678e9093a7",
+        "issued_at": "2026-12-14T19:02:15.696Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3c4r1mz6etxgjweykkj2"
+      }
+    },
+    {
+      "repo": "open-webui/open-webui",
+      "stars": 161069,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/open-webui/open-webui/main/Dockerfile",
+      "target_commit": "f8e9e6cef585b4bb83029d717ac4bef47ddb2a28",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "87804c2cec19749eb77bd23482fa7497cb6bd5c8a74d47f8401ab16e432b83bd",
+      "decision": "BLOCK",
+      "counts": {
+        "critical": 4,
+        "warn": 1,
+        "info": 0
+      },
+      "rules": [
+        {
+          "rule": "secret_literal_in_env",
+          "severity": "critical"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "secret_literal_in_env",
+          "severity": "critical"
+        },
+        {
+          "rule": "secret_literal_in_env",
+          "severity": "critical"
+        },
+        {
+          "rule": "curl_pipe_shell",
+          "severity": "critical"
+        }
+      ],
+      "instruction_count": 74,
+      "from_count": 2,
+      "verification_receipt": {
+        "receipt_id": "274f5bc09f87e0d81c7f55ab3114cd02832a5271d5d84e9dac34f6b1084c67cf",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/274f5bc09f87e0d81c7f55ab3114cd02832a5271d5d84e9dac34f6b1084c67cf",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/274f5bc09f87e0d81c7f55ab3114cd02832a5271d5d84e9dac34f6b1084c67cf",
+        "issued_at": "2026-12-14T19:02:17.363Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3dfm1mzmetxg1p8b5bcw"
+      }
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "stars": 160900,
+      "default_branch": "v8",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/Graphify-Labs/graphify/v8/Dockerfile",
+      "target_commit": "27692ddcecec0e183315329e8f418a7c1ff62244",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "ef964d5fa34394fc13525e3857b60437f623d2ef081a997e42255eb5f9d494b0",
+      "decision": "PASS",
+      "counts": {
+        "critical": 0,
+        "warn": 0,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 9,
+      "from_count": 1,
+      "verification_receipt": {
+        "receipt_id": "4864d0318cc97821faed2333f3d5805710281297fa6409b4355556ae45506a59",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/4864d0318cc97821faed2333f3d5805710281297fa6409b4355556ae45506a59",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/4864d0318cc97821faed2333f3d5805710281297fa6409b4355556ae45506a59",
+        "issued_at": "2026-12-14T19:02:18.948Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3f7d1n02etxgevuy8wri"
+      }
+    },
+    {
+      "repo": "harry0703/MoneyPrinterTurbo",
+      "stars": 149177,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/harry0703/MoneyPrinterTurbo/main/Dockerfile",
+      "target_commit": "7f2ab08431a6c2c867852418a40554f37c1830f5",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "a715fd1b65d8fd53cb58d57ff2d0d97361332964c6304aee4cf1e33756b47ae4",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 1,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 14,
+      "from_count": 1,
+      "verification_receipt": {
+        "receipt_id": "50b7e7ae6cf1ee4ef64a6d99a25b119de383f91ff12efb5d10d0cb0138e547ce",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/50b7e7ae6cf1ee4ef64a6d99a25b119de383f91ff12efb5d10d0cb0138e547ce",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/50b7e7ae6cf1ee4ef64a6d99a25b119de383f91ff12efb5d10d0cb0138e547ce",
+        "issued_at": "2026-12-14T19:02:21.282Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3gf61n0ietxg08t2r51k"
+      }
+    },
+    {
+      "repo": "excalidraw/excalidraw",
+      "stars": 137416,
+      "default_branch": "master",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/Dockerfile",
+      "target_commit": "3eeb6026bc7f25884491fbadc1941aaffe0ed104",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "7cbc62c709692fbf9e4e255cc786f46c1ddd2eb2a7859240fab6d60a2c2ac8aa",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 2,
+        "info": 0
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        }
+      ],
+      "instruction_count": 11,
+      "from_count": 2,
+      "verification_receipt": {
+        "receipt_id": "c52354093647c593305701419525facdd0448eeb4645a13e7d6a53e7b2d808a9",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/c52354093647c593305701419525facdd0448eeb4645a13e7d6a53e7b2d808a9",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/c52354093647c593305701419525facdd0448eeb4645a13e7d6a53e7b2d808a9",
+        "issued_at": "2026-12-14T19:02:23.003Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3hrk1n0yetxg2j8kjuht"
+      }
+    },
+    {
+      "repo": "rustdesk/rustdesk",
+      "stars": 135349,
+      "default_branch": "master",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/rustdesk/rustdesk/master/Dockerfile",
+      "target_commit": "8405eaedbe4d817a3bd7dc1defe109944f9cd64c",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "bf82fd7439907a412046db2298353f56a0959691c7b81986109d7eea6d4e8844",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 3,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "sudo_in_run",
+          "severity": "warn"
+        },
+        {
+          "rule": "sudo_in_run",
+          "severity": "warn"
+        },
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 16,
+      "from_count": 1,
+      "verification_receipt": {
+        "receipt_id": "26ac66f3ecc7af81d0c2d3cc48b38e7a6c10f93a63386f36fd71e8ba600bab62",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/26ac66f3ecc7af81d0c2d3cc48b38e7a6c10f93a63386f36fd71e8ba600bab62",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/26ac66f3ecc7af81d0c2d3cc48b38e7a6c10f93a63386f36fd71e8ba600bab62",
+        "issued_at": "2026-12-14T19:02:24.604Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3j0c1n1eetxgvejafp90"
+      }
+    },
+    {
+      "repo": "JuliusBrussee/caveman",
+      "stars": 126741,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/JuliusBrussee/caveman/main/Dockerfile",
+      "target_commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "0d9d72eb6ba5c0e5a46e9fa96d47696544b3f3686e45439e15f4fbadef285e25",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 1,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 30,
+      "from_count": 2,
+      "verification_receipt": {
+        "receipt_id": "5d1d75314102efec4e6292c2f6c3483babdc82e3b105ea1d2eb2a9e60a4b8537",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/5d1d75314102efec4e6292c2f6c3483babdc82e3b105ea1d2eb2a9e60a4b8537",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/5d1d75314102efec4e6292c2f6c3483babdc82e3b105ea1d2eb2a9e60a4b8537",
+        "issued_at": "2026-12-14T19:02:26.897Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3krd1n1uetxg9yhexray"
+      }
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "stars": 123463,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/browser-use/browser-use/main/Dockerfile",
+      "target_commit": "b9e14693e63f32154d30ba1959d7f83ac35800ab",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "01a2d13579badb6c7db59bf42e75daacafd51c14377cc8232a39ae82ccbd6c2d",
+      "decision": "PASS",
+      "counts": {
+        "critical": 0,
+        "warn": 0,
+        "info": 2
+      },
+      "rules": [
+        {
+          "rule": "apt_lists_not_cleaned",
+          "severity": "info"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 31,
+      "from_count": 1,
+      "verification_receipt": {
+        "receipt_id": "90f718df6525083d2238f8791a420be6da16a398e4a58282597c2362b62c394a",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/90f718df6525083d2238f8791a420be6da16a398e4a58282597c2362b62c394a",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/90f718df6525083d2238f8791a420be6da16a398e4a58282597c2362b62c394a",
+        "issued_at": "2026-12-14T19:02:28.452Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3lya1n2aetxg54ts618s"
+      }
+    },
+    {
+      "repo": "sherlock-project/sherlock",
+      "stars": 122903,
+      "default_branch": "master",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/sherlock-project/sherlock/master/Dockerfile",
+      "target_commit": "8d04b636979db6f0895c16e2526e7e21f0184526",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "54739419f77d80f9ce12c95d5bde7a3948f621d4f025c07c4997b3f728c3cccf",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 1,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 13,
+      "from_count": 2,
+      "verification_receipt": {
+        "receipt_id": "994f73d233343f8163edf306517b290bdd028774c7f20289fdd3941cc6a9494b",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/994f73d233343f8163edf306517b290bdd028774c7f20289fdd3941cc6a9494b",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/994f73d233343f8163edf306517b290bdd028774c7f20289fdd3941cc6a9494b",
+        "issued_at": "2026-12-14T19:02:29.996Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3n5k1n2qetxg3ztz4i2j"
+      }
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "stars": 121883,
+      "default_branch": "master",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/paperclipai/paperclip/master/Dockerfile",
+      "target_commit": "f2310483434c548385e897b7ebea182f8ea447cd",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "2427f5050df136315f073215272c1931197ed74621386004f0a8b22e6cb65b5c",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 18,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 165,
+      "from_count": 19,
+      "verification_receipt": {
+        "receipt_id": "7999881bcb5be31818606386eb622d008ed8d561a732e9702af76897d6379c6b",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/7999881bcb5be31818606386eb622d008ed8d561a732e9702af76897d6379c6b",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/7999881bcb5be31818606386eb622d008ed8d561a732e9702af76897d6379c6b",
+        "issued_at": "2026-12-14T19:02:31.632Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3ofs1n36etxgpr49j2sc"
+      }
+    },
+    {
+      "repo": "jaywcjlove/awesome-mac",
+      "stars": 120962,
+      "default_branch": "master",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/jaywcjlove/awesome-mac/master/Dockerfile",
+      "target_commit": "350bb987fd2eb78bec56d8c602c689fb3e88a36c",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "009a9188b663533c9f5f9e4e216d105288f7b78451f3aefe4d164e47b3fb0fa1",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 2,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 2,
+      "from_count": 1,
+      "verification_receipt": {
+        "receipt_id": "f909bb1d9fad135fbfb973293e76b754df5b08478d6c0c0594231d1d80c741ce",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/f909bb1d9fad135fbfb973293e76b754df5b08478d6c0c0594231d1d80c741ce",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/f909bb1d9fad135fbfb973293e76b754df5b08478d6c0c0594231d1d80c741ce",
+        "issued_at": "2026-12-14T19:02:33.283Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3pom1n3metxgg0m88ifu"
+      }
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "stars": 109967,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/Dockerfile",
+      "target_commit": "1ae374fd57f77d95d0860c506b7e0c235cc0e085",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "3c525abe5b41bd3b6169a806569794b13e075095aaca24dcaa7cb3c686732ad8",
+      "decision": "PASS",
+      "counts": {
+        "critical": 0,
+        "warn": 0,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 39,
+      "from_count": 3,
+      "verification_receipt": {
+        "receipt_id": "b0e08eb73199e6863d8ed0b8cb46f9ef67fa49c9b3d1171bcf208fd377d4776c",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/b0e08eb73199e6863d8ed0b8cb46f9ef67fa49c9b3d1171bcf208fd377d4776c",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/b0e08eb73199e6863d8ed0b8cb46f9ef67fa49c9b3d1171bcf208fd377d4776c",
+        "issued_at": "2026-12-14T19:02:34.997Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3r0a1n42etxgyej1wbck"
+      }
+    },
+    {
+      "repo": "D4Vinci/Scrapling",
+      "stars": 109422,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/D4Vinci/Scrapling/main/Dockerfile",
+      "target_commit": "47eb841fe5c8873d629f9dc5b5a09dddedc0f259",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "6f493a5f2d158f5c3b62b077009a56000101e675786b661224f8e0855ca1facc",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 1,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 12,
+      "from_count": 1,
+      "verification_receipt": {
+        "receipt_id": "fd03d8ec9ac7aac082a74ba75f021df64f35982a99feb6a99531803bf50e8142",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/fd03d8ec9ac7aac082a74ba75f021df64f35982a99feb6a99531803bf50e8142",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/fd03d8ec9ac7aac082a74ba75f021df64f35982a99feb6a99531803bf50e8142",
+        "issued_at": "2026-12-14T19:02:37.565Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3syq1n4ietxg6etrdnyu"
+      }
+    },
+    {
+      "repo": "pytorch/pytorch",
+      "stars": 105989,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/pytorch/pytorch/main/Dockerfile",
+      "target_commit": "cc9022f112bf4e428e788385cd51314b3b194334",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "4840f66028b9aa1e510689d22d5c46b6dd9732bedfb52f22f5cbea224265dc2a",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 8,
+        "info": 2
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "apt_lists_not_cleaned",
+          "severity": "info"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 137,
+      "from_count": 7,
+      "verification_receipt": {
+        "receipt_id": "0d1410af9cabee7d3786875e791f5484866823abd11f99aab0d80de85df37a23",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/0d1410af9cabee7d3786875e791f5484866823abd11f99aab0d80de85df37a23",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/0d1410af9cabee7d3786875e791f5484866823abd11f99aab0d80de85df37a23",
+        "issued_at": "2026-12-14T19:02:39.485Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3ugg1n4yetxg7gwmc7uj"
+      }
+    },
+    {
+      "repo": "odysseus-dev/odysseus",
+      "stars": 96424,
+      "default_branch": "dev",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/odysseus-dev/odysseus/dev/Dockerfile",
+      "target_commit": "57c3bcea9fab5a45b3b5a3f6b122cc7fa8471f16",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "1f4ad4d67564cb6f410727c4fd568a26bcf3a876698bd53ee8f29f3c1cf900e5",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 3,
+        "info": 0
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        }
+      ],
+      "instruction_count": 46,
+      "from_count": 3,
+      "verification_receipt": {
+        "receipt_id": "3cf45afa691b64164307bc04d012cb062418e0cc3fcb1e1fd6f0eb1c91851e65",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/3cf45afa691b64164307bc04d012cb062418e0cc3fcb1e1fd6f0eb1c91851e65",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/3cf45afa691b64164307bc04d012cb062418e0cc3fcb1e1fd6f0eb1c91851e65",
+        "issued_at": "2026-12-14T19:02:41.039Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3vp41n5eetxgdputxp0k"
+      }
+    },
+    {
+      "repo": "nvm-sh/nvm",
+      "stars": 96336,
+      "default_branch": "master",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/nvm-sh/nvm/master/Dockerfile",
+      "target_commit": "2c3c81460220c3164d991cfcd68f130dc85e25e2",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "bef29c3a16ce37830d833087a60c16243f8e501fb283ad7e49b5c23be50d8137",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 1,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "sudo_in_run",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 34,
+      "from_count": 1,
+      "verification_receipt": {
+        "receipt_id": "5f0c7e3f22a0c6576eb9a9d9b60f74cb52a017e3d7f31e708f3533df756b5a41",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/5f0c7e3f22a0c6576eb9a9d9b60f74cb52a017e3d7f31e708f3533df756b5a41",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/5f0c7e3f22a0c6576eb9a9d9b60f74cb52a017e3d7f31e708f3533df756b5a41",
+        "issued_at": "2026-12-14T19:02:42.720Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3wzs1n5uetxg65hmt1nn"
+      }
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "stars": 95541,
+      "default_branch": "main",
+      "dockerfile_path": "Dockerfile",
+      "raw_url": "https://raw.githubusercontent.com/infiniflow/ragflow/main/Dockerfile",
+      "target_commit": "d10fbff9754966daf296fd71c7faeb3e7fcadee0",
+      "collected_at": "2026-12-14T19:02:04.623229+00:00",
+      "dockerfile_sha256": "114777d085677ee260ba4c0bd2ee7214e2e140795a7e7aad527e77e434b7e217",
+      "decision": "REVIEW",
+      "counts": {
+        "critical": 0,
+        "warn": 6,
+        "info": 1
+      },
+      "rules": [
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "unpinned_base_image",
+          "severity": "warn"
+        },
+        {
+          "rule": "runs_as_root",
+          "severity": "warn"
+        },
+        {
+          "rule": "no_healthcheck",
+          "severity": "info"
+        }
+      ],
+      "instruction_count": 66,
+      "from_count": 7,
+      "verification_receipt": {
+        "receipt_id": "69ca95fe91ab3480d9a94cf36007078a49f497c109fbfb6859fa4ffd31f3d84a",
+        "verify_url": "https://api.smartapex.uk/v1/receipts/69ca95fe91ab3480d9a94cf36007078a49f497c109fbfb6859fa4ffd31f3d84a",
+        "cite_as": "Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/69ca95fe91ab3480d9a94cf36007078a49f497c109fbfb6859fa4ffd31f3d84a",
+        "issued_at": "2026-12-14T19:02:44.351Z",
+        "identity_level": "verified_agent_passport",
+        "agent_client": "hermes-agent",
+        "checks": [
+          "permissionless_tool_allowlist",
+          "permissionless_rate_limit_checked",
+          "data_only_read_only",
+          "no_order_execution",
+          "no_wallet_access",
+          "no_private_balance",
+          "no_source_release",
+          "agent_passport_signature_valid"
+        ]
+      },
+      "usage_review": {
+        "status": "accepted",
+        "id": "cmxnn3y7m1n6aetxg3y85bxhp"
+      }
+    }
+  ]
+}
