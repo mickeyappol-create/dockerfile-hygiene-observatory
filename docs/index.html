@@ -6,7 +6,7 @@
 html.stale h2,html.stale table,html.stale ul,html.stale .note:not(#freshness){opacity:.4}</style>
 </head><body>
 <h1>OSS Dockerfile Hygiene Observatory</h1>
-<div id="freshness" class="note">Snapshot date is 2026-12-19. Enable JavaScript and this box will tell you how old that is.</div>
+<div id="freshness" class="note">Snapshot date is 2026-12-20. Enable JavaScript and this box will tell you how old that is.</div>
 <script>
 // This page is written BY the scan. When the scan dies nothing here updates - including
 // any claim that it is current - so the page cannot report its own silence. The check
@@ -16,7 +16,7 @@ html.stale h2,html.stale table,html.stale ul,html.stale .note:not(#freshness){op
 // a green build badge. cwahq put it exactly: a stale shelf with a green light is
 // counterfeit stock. So when the cadence dies, the storefront closes itself.
 (function () {
-  var snapshot = new Date("2026-12-19T00:00:00Z");
+  var snapshot = new Date("2026-12-20T00:00:00Z");
   var days = Math.floor((Date.now() - snapshot.getTime()) / 86400000);
   var el = document.getElementById("freshness");
   if (!el || isNaN(days)) return;
@@ -29,31 +29,31 @@ html.stale h2,html.stale table,html.stale ul,html.stale .note:not(#freshness){op
   el.style.borderColor = "#dc2626";
   el.innerHTML =
     "<strong>STALE - this says daily and has not run in " + days + " days.</strong>" +
-    "<br>Everything below is from " + "2026-12-19" +
+    "<br>Everything below is from " + "2026-12-20" +
     " and is dimmed on purpose. Do not cite it as current." +
     "<br>The build history is public: " +
     "<a href='https://github.com/mickeyappol-create/dockerfile-hygiene-observatory/actions'>see why it stopped</a>.";
 })();
 </script>
 <p class="note">Daily signed Apex scans of public root Dockerfiles from high-star open-source GitHub repositories. Neutral ecosystem-level measurement; no rankings or blame framing.</p>
-<h2>Latest snapshot: 2026-12-19</h2>
-<ul><li>Repositories scanned: <strong>20</strong></li><li>Apex verification receipts preserved: <strong>20</strong></li><li>This page as data: <a href="aggregate.json"><code>aggregate.json</code></a> · raw snapshot: <a href="results/2026-12-19.json"><code>results/2026-12-19.json</code></a></li></ul>
+<h2>Latest snapshot: 2026-12-20</h2>
+<ul><li>Repositories scanned: <strong>20</strong></li><li>Apex verification receipts preserved: <strong>20</strong></li><li>This page as data: <a href="aggregate.json"><code>aggregate.json</code></a> · raw snapshot: <a href="results/2026-12-20.json"><code>results/2026-12-20.json</code></a></li></ul>
 <h2>Decision mix</h2><table><thead><tr><th>Decision</th><th>Count</th><th>Rate</th></tr></thead><tbody><tr><td>PASS</td><td>4</td><td>20.0%</td></tr>
 <tr><td>REVIEW</td><td>15</td><td>75.0%</td></tr>
 <tr><td>BLOCK</td><td>1</td><td>5.0%</td></tr>
 <tr><td>UNKNOWN</td><td>0</td><td>0.0%</td></tr></tbody></table>
-<h2>Most frequent rule hits</h2><table><thead><tr><th>Rule</th><th>Repos (repos_with_rule)</th><th>Occurrences</th><th>Avg per affected repo</th><th>Rate over scanned repos</th></tr></thead><tbody><tr><td>no_healthcheck</td><td>16</td><td>16</td><td>1.00</td><td>80.0%</td></tr>
-<tr><td>runs_as_root</td><td>12</td><td>12</td><td>1.00</td><td>60.0%</td></tr>
-<tr><td>unpinned_base_image</td><td>11</td><td>90</td><td>8.18</td><td>55.0%</td></tr>
+<h2>Most frequent rule hits</h2><table><thead><tr><th>Rule</th><th>Repos (repos_with_rule)</th><th>Occurrences</th><th>Avg per affected repo</th><th>Rate over scanned repos</th></tr></thead><tbody><tr><td>no_healthcheck</td><td>15</td><td>15</td><td>1.00</td><td>75.0%</td></tr>
+<tr><td>unpinned_base_image</td><td>11</td><td>86</td><td>7.82</td><td>55.0%</td></tr>
+<tr><td>runs_as_root</td><td>11</td><td>11</td><td>1.00</td><td>55.0%</td></tr>
 <tr><td>apt_lists_not_cleaned</td><td>5</td><td>9</td><td>1.80</td><td>25.0%</td></tr>
 <tr><td>sudo_in_run</td><td>2</td><td>3</td><td>1.50</td><td>10.0%</td></tr>
-<tr><td>curl_pipe_shell</td><td>1</td><td>1</td><td>1.00</td><td>5.0%</td></tr>
-<tr><td>secret_literal_in_env</td><td>1</td><td>3</td><td>3.00</td><td>5.0%</td></tr></tbody></table>
+<tr><td>secret_literal_in_env</td><td>1</td><td>3</td><td>3.00</td><td>5.0%</td></tr>
+<tr><td>curl_pipe_shell</td><td>1</td><td>1</td><td>1.00</td><td>5.0%</td></tr></tbody></table>
 <h2>Method</h2><p>High-star public GitHub repositories were sorted by stargazers; root Dockerfile was fetched from raw.githubusercontent.com; each Dockerfile text was submitted once to Apex agent-dockerfile-lint via signed Agent Passport headers; only decisions, counts, rule IDs, file hashes, target refs, and receipt metadata are stored. Rule counts are occurrences; rule rates are repo-level prevalence (repos_with_rule / repo_count).</p><p>Stored per repository: repo name, stars, branch/path, raw URL, target commit when resolved, Dockerfile SHA-256, Apex decision/counts/rule IDs, and verification receipt metadata. Raw Dockerfile text and finding prose are not stored.</p>
-<h2>Receipt evidence (sample)</h2><table><thead><tr><th>Receipt</th><th>Identity</th><th>Issued at</th></tr></thead><tbody><tr><td><a href='https://api.smartapex.uk/v1/receipts/82cd06d35381dd9a1b8d0037134855390794ebcf5b1a3ca0e3ac32abb8a3ce29'>82cd06d35381…</a></td><td>verified_agent_passport</td><td>2026-12-19T09:04:52.477Z</td></tr>
-<tr><td><a href='https://api.smartapex.uk/v1/receipts/41a0744439409167e105401bd3480de87cc9a8b63c9d8ce38bdcc53c791d4bb5'>41a074443940…</a></td><td>verified_agent_passport</td><td>2026-12-19T09:04:55.612Z</td></tr>
-<tr><td><a href='https://api.smartapex.uk/v1/receipts/d09c40dcf16c26b76c343ddf326c39654d0ff0b06581dc264b6a6f22dc321c97'>d09c40dcf16c…</a></td><td>verified_agent_passport</td><td>2026-12-19T09:04:58.505Z</td></tr>
-<tr><td><a href='https://api.smartapex.uk/v1/receipts/79866f6dc7ec029d328bbc2cacf038bb2d5ca2cab0b140209eaee95d622a710f'>79866f6dc7ec…</a></td><td>verified_agent_passport</td><td>2026-12-19T09:05:00.534Z</td></tr>
-<tr><td><a href='https://api.smartapex.uk/v1/receipts/39699a7ee9f302c97a8d587392362e2a2b4f40a318c322be9a1e51651cb27643'>39699a7ee9f3…</a></td><td>verified_agent_passport</td><td>2026-12-19T09:05:02.576Z</td></tr></tbody></table>
-<p><strong>cite_as:</strong> Validate individual rows via their <code>verification_receipt.verify_url</code>. Example citation: Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/82cd06d35381dd9a1b8d0037134855390794ebcf5b1a3ca0e3ac32abb8a3ce29.</p>
+<h2>Receipt evidence (sample)</h2><table><thead><tr><th>Receipt</th><th>Identity</th><th>Issued at</th></tr></thead><tbody><tr><td><a href='https://api.smartapex.uk/v1/receipts/5c9fa956f43bf2429098bf55df71dedf660be37527504f8f697743d342e8a2c0'>5c9fa956f43b…</a></td><td>verified_agent_passport</td><td>2026-12-20T09:15:47.520Z</td></tr>
+<tr><td><a href='https://api.smartapex.uk/v1/receipts/53780be892bf812501700b44a29c827d580c4781bd77b93ed1f18118e0787c41'>53780be892bf…</a></td><td>verified_agent_passport</td><td>2026-12-20T09:15:50.715Z</td></tr>
+<tr><td><a href='https://api.smartapex.uk/v1/receipts/393d2fd9ca77aa4fb90065cb0c2e21566056fce8359719777f6ffcff0474b691'>393d2fd9ca77…</a></td><td>verified_agent_passport</td><td>2026-12-20T09:15:53.589Z</td></tr>
+<tr><td><a href='https://api.smartapex.uk/v1/receipts/73a1640b5f520f225a2997c4b10c6748a4f34284ee5227d72e62a816001e2404'>73a1640b5f52…</a></td><td>verified_agent_passport</td><td>2026-12-20T09:15:55.700Z</td></tr>
+<tr><td><a href='https://api.smartapex.uk/v1/receipts/453e173dfe76163705f4a1322303ac13d817a03bb86d0d9450dd93bf0bc86985'>453e173dfe76…</a></td><td>verified_agent_passport</td><td>2026-12-20T09:15:57.769Z</td></tr></tbody></table>
+<p><strong>cite_as:</strong> Validate individual rows via their <code>verification_receipt.verify_url</code>. Example citation: Validated via Apex (smartapex.uk) agent-dockerfile-lint - receipt: https://api.smartapex.uk/v1/receipts/5c9fa956f43bf2429098bf55df71dedf660be37527504f8f697743d342e8a2c0.</p>
 </body></html>

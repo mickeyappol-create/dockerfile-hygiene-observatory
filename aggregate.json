@@ -1,8 +1,8 @@
 {
   "schema": "dockerfile-hygiene-observatory-aggregate/1",
-  "updated_at": "2026-12-19T09:05:26.456846+00:00",
+  "updated_at": "2026-12-20T09:16:20.655854+00:00",
   "latest": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "repo_count": 20,
     "decision_counts": {
       "REVIEW": 15,
@@ -15,9 +15,9 @@
       "BLOCK": 0.05
     },
     "rule_counts": {
-      "unpinned_base_image": 90,
-      "no_healthcheck": 16,
-      "runs_as_root": 12,
+      "unpinned_base_image": 86,
+      "no_healthcheck": 15,
+      "runs_as_root": 11,
       "apt_lists_not_cleaned": 9,
       "secret_literal_in_env": 3,
       "sudo_in_run": 3,
@@ -25,27 +25,27 @@
     },
     "rule_counts_meaning": "occurrences across all scanned Dockerfiles; a single repo can contribute multiple occurrences",
     "rule_repos_with_rule": {
-      "no_healthcheck": 16,
-      "runs_as_root": 12,
+      "no_healthcheck": 15,
       "unpinned_base_image": 11,
+      "runs_as_root": 11,
       "apt_lists_not_cleaned": 5,
       "sudo_in_run": 2,
-      "curl_pipe_shell": 1,
-      "secret_literal_in_env": 1
+      "secret_literal_in_env": 1,
+      "curl_pipe_shell": 1
     },
     "rule_rates": {
-      "unpinned_base_image": 0.55,
       "apt_lists_not_cleaned": 0.25,
-      "no_healthcheck": 0.8,
-      "runs_as_root": 0.6,
-      "curl_pipe_shell": 0.05,
+      "unpinned_base_image": 0.55,
+      "no_healthcheck": 0.75,
+      "runs_as_root": 0.55,
       "secret_literal_in_env": 0.05,
+      "curl_pipe_shell": 0.05,
       "sudo_in_run": 0.1
     },
     "rule_rates_meaning": "repos_with_rule divided by repo_count; each rule counted at most once per repo",
     "severity_counts": {
-      "warn": 105,
-      "info": 25,
+      "warn": 100,
+      "info": 24,
       "critical": 4
     },
     "receipt_count": 20,
@@ -7116,10 +7116,60 @@
       },
       "receipt_count": 20,
       "method": "High-star public GitHub repositories were sorted by stargazers; root Dockerfile was fetched from raw.githubusercontent.com; each Dockerfile text was submitted once to Apex agent-dockerfile-lint via signed Agent Passport headers; only decisions, counts, rule IDs, file hashes, target refs, and receipt metadata are stored. Rule counts are occurrences; rule rates are repo-level prevalence (repos_with_rule / repo_count)."
+    },
+    {
+      "date": "2026-12-20",
+      "repo_count": 20,
+      "decision_counts": {
+        "REVIEW": 15,
+        "PASS": 4,
+        "BLOCK": 1
+      },
+      "decision_rates": {
+        "REVIEW": 0.75,
+        "PASS": 0.2,
+        "BLOCK": 0.05
+      },
+      "rule_counts": {
+        "unpinned_base_image": 86,
+        "no_healthcheck": 15,
+        "runs_as_root": 11,
+        "apt_lists_not_cleaned": 9,
+        "secret_literal_in_env": 3,
+        "sudo_in_run": 3,
+        "curl_pipe_shell": 1
+      },
+      "rule_counts_meaning": "occurrences across all scanned Dockerfiles; a single repo can contribute multiple occurrences",
+      "rule_repos_with_rule": {
+        "no_healthcheck": 15,
+        "unpinned_base_image": 11,
+        "runs_as_root": 11,
+        "apt_lists_not_cleaned": 5,
+        "sudo_in_run": 2,
+        "secret_literal_in_env": 1,
+        "curl_pipe_shell": 1
+      },
+      "rule_rates": {
+        "apt_lists_not_cleaned": 0.25,
+        "unpinned_base_image": 0.55,
+        "no_healthcheck": 0.75,
+        "runs_as_root": 0.55,
+        "secret_literal_in_env": 0.05,
+        "curl_pipe_shell": 0.05,
+        "sudo_in_run": 0.1
+      },
+      "rule_rates_meaning": "repos_with_rule divided by repo_count; each rule counted at most once per repo",
+      "severity_counts": {
+        "warn": 100,
+        "info": 24,
+        "critical": 4
+      },
+      "receipt_count": 20,
+      "method": "High-star public GitHub repositories were sorted by stargazers; root Dockerfile was fetched from raw.githubusercontent.com; each Dockerfile text was submitted once to Apex agent-dockerfile-lint via signed Agent Passport headers; only decisions, counts, rule IDs, file hashes, target refs, and receipt metadata are stored. Rule counts are occurrences; rule rates are repo-level prevalence (repos_with_rule / repo_count)."
     }
   ],
   "data_links": {
-    "latest_results": "results/2026-12-19.json"
+    "latest_results": "results/2026-12-20.json"
   },
   "limits": {
     "daily_lint_max": 100,
